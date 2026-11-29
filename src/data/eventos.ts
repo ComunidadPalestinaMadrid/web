@@ -386,6 +386,9 @@ export const EFEMERIDES: Efemeride[] = [
     mes: 11,
     anio: 1947,
     descripcion: 'El 29 de noviembre de 1947 la Asamblea General de la ONU aprobó la resolución 181, que dividía Palestina sin consultar a su población. Cada año recordamos lo que supuso y reivindicamos el derecho del pueblo palestino a decidir su futuro.',
+    imagen: '/images/efemerides/29n-particion-hypocrisy.webp',
+    altImagen: 'Ilustración en dos viñetas: en 1947 la ONU entrega a un hombre palestino la resolución 181 entre hojas de olivo; en 1978 le entrega el Día Internacional de Solidaridad entre alambradas de espino.',
+    creditoImagen: 'Ilustración de Shadi Haddadin (@shadi_haddadin) para @flyers_for_falastin. «Observing Hypocrisy».',
     contenido: `
 <p>El 29 de noviembre suele presentarse como el Día Internacional de Solidaridad con el Pueblo Palestino. Sin embargo, para muchas personas palestinas esta fecha marca también el recuerdo de una decisión que cambió el destino de nuestro país: la aprobación, en 1947, de la partición de Palestina por parte de la ONU.</p>
 
