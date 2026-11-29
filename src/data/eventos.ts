@@ -380,12 +380,29 @@ export const EFEMERIDES: Efemeride[] = [
     descripcion: 'El 20 de noviembre, Día Mundial de la Infancia, ponemos el foco en los niños y las niñas palestinas, que crecen bajo ocupación militar, bloqueo y ataques. Reclamamos el cumplimiento de la Convención sobre los Derechos del Niño para toda la infancia palestina, sin excepciones, y el fin de la impunidad ante los crímenes contra la niñez.'
   },
   {
-    id: 'solidaridad',
+    id: '29n-dia-particion',
     titulo: 'Día de la Partición de Palestina',
     dia: 29,
     mes: 11,
     anio: 1947,
-    descripcion: 'El 29 de noviembre de 1947 la Asamblea General de Naciones Unidas aprobó la resolución 181, que dividía Palestina sin consultar a su población. Cada año recordamos esa fecha para reivindicar el derecho a la autodeterminación y exigir el fin de la ocupación.'
+    descripcion: 'El 29 de noviembre de 1947 la Asamblea General de la ONU aprobó la resolución 181, que dividía Palestina sin consultar a su población. Cada año recordamos lo que supuso y reivindicamos el derecho del pueblo palestino a decidir su futuro.',
+    contenido: `
+<p>El 29 de noviembre suele presentarse como el Día Internacional de Solidaridad con el Pueblo Palestino. Sin embargo, para muchas personas palestinas esta fecha marca también el recuerdo de una decisión que cambió el destino de nuestro país: la aprobación, en 1947, de la partición de Palestina por parte de la ONU.</p>
+
+<p>Desde entonces, generaciones de palestinos han vivido las consecuencias de un proceso que supuso el desarraigo de cientos de miles de personas, la pérdida de sus hogares y la negación continuada de derechos fundamentales.</p>
+
+<p>Recordar esta fecha no consiste únicamente en expresar solidaridad. Consiste también en afirmar un principio universal: ningún pueblo debe sufrir discriminación, expulsión, ocupación o privación de derechos por razón de su origen, identidad o pertenencia nacional.</p>
+
+<p>El pueblo palestino y su diáspora tiene derecho a retornar a su tierra y pueblos de origen, a vivir con libertad, igualdad, seguridad y dignidad. Tiene derecho a preservar su identidad, su memoria y su vínculo con la tierra en la que ha vivido durante generaciones. Y tiene derecho, como cualquier otro pueblo, a decidir libremente su futuro.</p>
+
+<p>En un momento en que Palestina sigue enfrentándose al genocidio, el desplazamiento forzado y la negación de derechos básicos, la solidaridad adquiere un significado concreto: defender la igualdad de todos los seres humanos ante la ley y rechazar cualquier sistema basado en la dominación, la segregación o el despojo como el que impone el sionismo.</p>
+
+<p>Porque la solidaridad con Palestina no trata solo del pasado. Trata del derecho de un pueblo a existir, vivir y prosperar en libertad y con dignidad. 🇵🇸</p>
+
+<p><strong>Que viva nuestra Palestina libre desde el río hasta el mar.</strong></p>
+
+<p class="firma-efemeride">Comunidad Hispano Palestina Jerusalén · <a href="https://t.me/comunidadpalestinamadrid">@comunidadpalestinamadrid</a></p>
+`
   },
   {
     id: 'ddhh',

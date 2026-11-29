@@ -1143,3 +1143,12 @@ a.tarjeta:hover .tarjeta__titulo { color: var(--ps-rojo); }
 .campana-informe__cifras strong { color: var(--tinta); }
 .campana-informe__nota { margin: 0; color: var(--texto-suave); font-size: var(--t-base); }
 .campana-informe__boton { flex: 0 0 auto; }
+
+/* Firma al pie de una efemeride ------------------------------------------- */
+.firma-efemeride {
+  margin-top: 2rem; padding-top: 1rem;
+  border-top: 1px solid var(--linea);
+  font-family: var(--fuente); font-size: var(--t-base);
+  color: var(--texto-suave);
+}
+.firma-efemeride a { text-decoration: underline; text-underline-offset: 2px; }
