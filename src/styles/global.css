@@ -412,6 +412,7 @@ a.tarjeta:hover .tarjeta__titulo { color: var(--ps-rojo); }
 /* Eventos: botones de accion --------------------------------------------- */
 .evento__acciones { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .9rem 0 0; }
 .boton--pequeno { padding: .45rem .9rem; font-size: var(--t-base); }
+.boton--grande { padding: 1rem 1.9rem; font-size: var(--t-lg); }
 
 /* Prensa: buscador, sala de prensa y apariciones -------------------------- */
 .buscador { margin-bottom: 1.7rem; max-width: 34rem; }

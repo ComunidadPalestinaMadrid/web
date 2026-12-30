@@ -53,8 +53,8 @@ const clase = evento.categoria === 'movilización' ? 'etiqueta--comunicado' : ev
             <p class="evento-ficha__dato">{t('common.lugar')}: <strong>{evento.lugar}</strong></p>
             <p class="boton-fila">
               {evento.inscripcion && (
-                <a class="boton boton--primario boton--pequeno" href={evento.inscripcion} target="_blank" rel="noopener">
-                  Inscribirme en el formulario ↗
+                <a class="boton boton--primario boton--grande" href={evento.inscripcion} target="_blank" rel="noopener">
+                  QUIERO PARTICIPAR ↗
                 </a>
               )}
               <a class={'boton boton--pequeno ' + (evento.inscripcion ? 'boton--fantasma' : 'boton--primario')} href={enlaceGoogleCalendar(evento)} target="_blank" rel="noopener">
@@ -75,8 +75,8 @@ const clase = evento.categoria === 'movilización' ? 'etiqueta--comunicado' : ev
 
           {evento.inscripcion && (
             <p class="mt-3">
-              <a class="boton boton--primario" href={evento.inscripcion} target="_blank" rel="noopener">
-                Inscribirme en el formulario ↗
+              <a class="boton boton--primario boton--grande" href={evento.inscripcion} target="_blank" rel="noopener">
+                QUIERO PARTICIPAR ↗
               </a>
             </p>
           )}
