@@ -18,10 +18,47 @@ export interface Evento {
   detalle?: string;
   /** Precio de entrada en euros (0 = entrada libre). Si falta, no se declara oferta. */
   precio?: number;
+  /** Enlace al formulario de inscripcion, si el acto la requiere */
+  inscripcion?: string;
   destacado?: boolean;
 }
 
 export const EVENTOS: Evento[] = [
+  {
+    id: 'jornada-hummus-falafel-2027',
+    titulo: 'El mejor hummus y falafel de Madrid. Jornada gastronómica palestina.',
+    fecha: '2027-01-22',
+    hora: '19:00',
+    lugar: 'Ateneo La Maliciosa, C/ Peñuelas 12, Madrid',
+    descripcion: 'Jornada gastronómica palestina con concurso y entrega de placas al Mejor Hummus 2027 y al Mejor Falafel 2027. Viernes 22 de enero de 2027, 19:00 h, Ateneo La Maliciosa (C/ Peñuelas 12).',
+    categoria: 'cultural',
+    inscripcion: 'https://forms.gle/8Znzryj3JtdGD48m9',
+    detalle: `
+<h2>NUESTRA CULTURA ES NUESTRA IDENTIDAD, Y LA COMPARTIMOS CON ORGULLO</h2>
+
+<p>La tierra, la historia, la gastronomía y las tradiciones forman parte de la identidad de un pueblo. Hoy, incluso nuestra gastronomía es objeto de apropiación: platos como el hummus y el falafel, profundamente arraigados en la tradición palestina, se comercializan en restaurantes sionistas y se presentan como propios, invisibilizando sus orígenes y su historia.</p>
+
+<p>Desde la <em>Comunidad Hispano-Palestina Jerusalén</em> queremos reivindicar y dar visibilidad a nuestro patrimonio gastronómico, compartir nuestras raíces y mantener viva una cultura que forma parte de nuestra historia y nuestra identidad.</p>
+
+<p>Por eso os invitamos a una jornada cultural y gastronómica dedicada a dos de nuestros platos más emblemáticos: el hummus y el falafel.</p>
+
+<p>Celebraremos un concurso y entregaremos las placas al <em>Mejor Hummus 2027</em> y al <em>Mejor Falafel 2027</em>.</p>
+
+<h3>QUEREMOS QUE FORMES PARTE</h3>
+
+<ul>
+  <li>👩‍🍳Como cocinero/a, presentando tu elaboración.</li>
+  <li>🥄 Como catador/a, degustando y valorando las propuestas. Tiene un precio de 10€.</li>
+</ul>
+
+<p>Inscríbete en el formulario e indica cómo quieres participar. ¡Anímate, te esperamos!</p>
+
+<p>📅 Viernes 22 de enero de 2027 a las 19:00 h<br>
+📌 Ateneo La Maliciosa (C/ Peñuelas 12)</p>
+`,
+    precio: 10,
+    destacado: true
+  },
   {
     id: 'particion-palestina-2026',
     titulo: 'Concentración por el Día de la Partición de Palestina',

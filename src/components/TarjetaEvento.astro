@@ -42,7 +42,12 @@ const cuando = fechaBruta.charAt(0).toUpperCase() + fechaBruta.slice(1) + (rango
     <p class="evento__desc">{evento.descripcion}</p>
     <p class="evento__lugar">{t('common.lugar')}: {evento.lugar}</p>
     <p class="evento__acciones">
-      <a class="boton boton--primario boton--pequeno" href={enlaceGoogleCalendar(evento)} target="_blank" rel="noopener">
+      {evento.inscripcion && (
+        <a class="boton boton--primario boton--pequeno" href={evento.inscripcion} target="_blank" rel="noopener">
+          Inscribirme ↗
+        </a>
+      )}
+      <a class={'boton boton--pequeno ' + (evento.inscripcion ? 'boton--fantasma' : 'boton--primario')} href={enlaceGoogleCalendar(evento)} target="_blank" rel="noopener">
         {t('cal.googleAdd')} ↗
       </a>
       <a class="boton boton--fantasma boton--pequeno" href={withBase('/calendario/' + evento.id + '.ics')} download>
