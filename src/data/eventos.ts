@@ -32,6 +32,8 @@ export const EVENTOS: Evento[] = [
     lugar: 'Ateneo La Maliciosa, C/ Peñuelas 12, Madrid',
     descripcion: 'Jornada gastronómica palestina con concurso y entrega de placas al Mejor Hummus 2027 y al Mejor Falafel 2027. Viernes 22 de enero de 2027, 19:00 h, Ateneo La Maliciosa (C/ Peñuelas 12).',
     categoria: 'cultural',
+    imagen: '/images/uploads/hummus-falafel-2027.webp',
+    cartel: '/images/uploads/hummus-falafel-2027-original.webp',
     inscripcion: 'https://forms.gle/8Znzryj3JtdGD48m9',
     detalle: `
 <h2>NUESTRA CULTURA ES NUESTRA IDENTIDAD, Y LA COMPARTIMOS CON ORGULLO</h2>
